@@ -18,7 +18,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-
+open new terminal
 
 ### Frontend
 ```bash
