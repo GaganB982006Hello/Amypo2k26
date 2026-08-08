@@ -1,0 +1,25 @@
+# Node dependencies & builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Environment variables & secrets
+.env
+*.env
+
+# SQLite databases / local DBs
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
