@@ -12,9 +12,10 @@ This repository contains a full-stack assessment evaluation system for the AMYPO
 ### Backend
 ```bash
 cd backend
-python -m venv .venv
+python -m venv .venv --without-pip
 .venv\Scripts\activate
 pip install -r requirements.txt
+deactivate
 python main.py
 ```
 
